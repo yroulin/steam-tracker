@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T23:05:30.390224+00:00",
+  "generated": "2026-11-28T21:58:03.407037+00:00",
   "source": "api",
   "accounts": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "total_unique_games": 803,
-  "total_hours": 5232.6,
+  "total_hours": 5234.5,
   "games": [
     {
       "appid": "570",
@@ -205,11 +205,11 @@
       "appid": "264710",
       "name": "Subnautica",
       "accounts": {
-        "y.roulin.tk": 102.1
+        "y.roulin.tk": 103.8
       },
       "last_played": 0,
       "img_icon_url": "8a14ceef6e230330a916d7a6324b8c52d464d569",
-      "total_hours": 102.1,
+      "total_hours": 103.8,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -291,11 +291,11 @@
       "appid": "1030300",
       "name": "Hollow Knight: Silksong",
       "accounts": {
-        "y.roulin.tk": 65.3
+        "y.roulin.tk": 65.4
       },
       "last_played": 0,
       "img_icon_url": "b4a999c1302e3ac123c041fd41bb8a34528c6ab5",
-      "total_hours": 65.3,
+      "total_hours": 65.4,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -2879,6 +2879,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "491040",
+      "name": "Bot Vice",
+      "accounts": {
+        "y.roulin.tk": 3.4
+      },
+      "last_played": 0,
+      "img_icon_url": "9bd8454d28f77b8e5409c3a5942a016ed485411d",
+      "total_hours": 3.4,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-04",
+      "price_usd": 1.99,
+      "is_free": false,
+      "price_updated": 1795563776.9215503,
+      "cost_per_hour": 0.59,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "394310",
       "name": "Punch Club",
       "accounts": {
@@ -2928,33 +2955,6 @@
       "is_free": false,
       "price_updated": 1795563775.7240093,
       "cost_per_hour": 2.94,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "491040",
-      "name": "Bot Vice",
-      "accounts": {
-        "y.roulin.tk": 3.3
-      },
-      "last_played": 0,
-      "img_icon_url": "9bd8454d28f77b8e5409c3a5942a016ed485411d",
-      "total_hours": 3.3,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-04",
-      "price_usd": 1.99,
-      "is_free": false,
-      "price_updated": 1795563776.9215503,
-      "cost_per_hour": 0.6,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -26028,7 +26028,7 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-11-27T23:05:30+00:00",
+  "family_sync_checked": "2026-11-28T21:58:03+00:00",
   "metadata_warnings": {
     "prices": 0,
     "achievements": 388
