@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T21:58:03.407037+00:00",
+  "generated": "2026-11-29T21:58:47.805020+00:00",
   "source": "api",
   "accounts": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "total_unique_games": 803,
-  "total_hours": 5234.5,
+  "total_hours": 5235.9,
   "games": [
     {
       "appid": "570",
@@ -205,11 +205,11 @@
       "appid": "264710",
       "name": "Subnautica",
       "accounts": {
-        "y.roulin.tk": 103.8
+        "y.roulin.tk": 104.2
       },
       "last_played": 0,
       "img_icon_url": "8a14ceef6e230330a916d7a6324b8c52d464d569",
-      "total_hours": 103.8,
+      "total_hours": 104.2,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -1629,6 +1629,33 @@
       "achievements_complete": false
     },
     {
+      "appid": "3242750",
+      "name": "Level Devil",
+      "accounts": {
+        "y.roulin.tk": 11.2
+      },
+      "last_played": 0,
+      "img_icon_url": "c32c49f29be153c510cb6ffd09e90c4d994589e0",
+      "total_hours": 11.2,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-04",
+      "price_usd": 6.99,
+      "is_free": false,
+      "price_updated": 1795563743.6099803,
+      "cost_per_hour": 0.62,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "387290",
       "name": "Ori and the Blind Forest: Definitive Edition",
       "accounts": {
@@ -1729,33 +1756,6 @@
       "achievements_total": 205,
       "achievements_pct": 11,
       "achievements_complete": true
-    },
-    {
-      "appid": "3242750",
-      "name": "Level Devil",
-      "accounts": {
-        "y.roulin.tk": 10.4
-      },
-      "last_played": 0,
-      "img_icon_url": "c32c49f29be153c510cb6ffd09e90c4d994589e0",
-      "total_hours": 10.4,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-04",
-      "price_usd": 6.99,
-      "is_free": false,
-      "price_updated": 1795563743.6099803,
-      "cost_per_hour": 0.67,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
     },
     {
       "appid": "39140",
@@ -5849,6 +5849,33 @@
       "achievements_complete": false
     },
     {
+      "appid": "1913120",
+      "name": "Tears of Metal",
+      "accounts": {
+        "y.roulin.tk": 0.2
+      },
+      "last_played": 0,
+      "img_icon_url": "b78b67a2bb56418e2b4c07821216f7a62386a020",
+      "total_hours": 0.2,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-06",
+      "price_usd": 24.99,
+      "is_free": false,
+      "price_updated": 1795649312.5542848,
+      "cost_per_hour": 124.95,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "437920",
       "name": "Tricky Towers",
       "accounts": {
@@ -6229,7 +6256,7 @@
       "first_seen": "2026-11-22",
       "price_usd": 0,
       "is_free": true,
-      "price_updated": 1795380873.4844131,
+      "price_updated": 1795989565.1911352,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -23141,33 +23168,6 @@
       "achievements_complete": false
     },
     {
-      "appid": "1913120",
-      "name": "Tears of Metal",
-      "accounts": {
-        "y.roulin.tk": 0.0
-      },
-      "last_played": 0,
-      "img_icon_url": "b78b67a2bb56418e2b4c07821216f7a62386a020",
-      "total_hours": 0.0,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-06",
-      "price_usd": 24.99,
-      "is_free": false,
-      "price_updated": 1795649312.5542848,
-      "cost_per_hour": null,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
       "appid": "1361510",
       "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
       "accounts": {
@@ -26028,7 +26028,7 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-11-28T21:58:03+00:00",
+  "family_sync_checked": "2026-11-29T21:58:48+00:00",
   "metadata_warnings": {
     "prices": 0,
     "achievements": 388
