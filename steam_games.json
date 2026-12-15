@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T05:23:28.116051+00:00",
+  "generated": "2026-12-15T11:46:45.444808+00:00",
   "source": "api",
   "accounts": [
     {
@@ -31,8 +31,8 @@
       "avatar": "https://avatars.steamstatic.com/8df1d8e32138fea510acb734f89c5fd0fa4dc411_full.jpg"
     }
   ],
-  "total_unique_games": 804,
-  "total_hours": 5241.2,
+  "total_unique_games": 805,
+  "total_hours": 5245.0,
   "games": [
     {
       "appid": "570",
@@ -205,11 +205,11 @@
       "appid": "264710",
       "name": "Subnautica",
       "accounts": {
-        "y.roulin.tk": 107.2
+        "y.roulin.tk": 108.0
       },
       "last_played": 0,
       "img_icon_url": "8a14ceef6e230330a916d7a6324b8c52d464d569",
-      "total_hours": 107.2,
+      "total_hours": 108.0,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -390,11 +390,11 @@
       "appid": "3405340",
       "name": "Megabonk",
       "accounts": {
-        "y.roulin.tk": 47.6
+        "y.roulin.tk": 47.9
       },
       "last_played": 0,
       "img_icon_url": "8e0ff36cdb1076d69347a2796c7ef5ee18b2fee8",
-      "total_hours": 47.6,
+      "total_hours": 47.9,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -406,7 +406,7 @@
       "price_usd": 5.49,
       "is_free": false,
       "price_updated": 1796880186.4209802,
-      "cost_per_hour": 0.12,
+      "cost_per_hour": 0.11,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -1430,6 +1430,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "1868140",
+      "name": "DAVE THE DIVER",
+      "accounts": {
+        "y.roulin.tk": 13.1
+      },
+      "last_played": 0,
+      "img_icon_url": "2f19d6889f66eae88e8b5a36727d560ec88a00cb",
+      "total_hours": 13.1,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-04",
+      "price_usd": 19.99,
+      "is_free": false,
+      "price_updated": 1796880215.7660515,
+      "cost_per_hour": 1.53,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "230410",
       "name": "Warframe",
       "accounts": {
@@ -1460,33 +1487,6 @@
       "achievements_total": 193,
       "achievements_pct": 11,
       "achievements_complete": true
-    },
-    {
-      "appid": "1868140",
-      "name": "DAVE THE DIVER",
-      "accounts": {
-        "y.roulin.tk": 12.8
-      },
-      "last_played": 0,
-      "img_icon_url": "2f19d6889f66eae88e8b5a36727d560ec88a00cb",
-      "total_hours": 12.8,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-04",
-      "price_usd": 19.99,
-      "is_free": false,
-      "price_updated": 1796880215.7660515,
-      "cost_per_hour": 1.56,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
     },
     {
       "appid": "108800",
@@ -2212,11 +2212,11 @@
       "appid": "848450",
       "name": "Subnautica: Below Zero",
       "accounts": {
-        "y.roulin.tk": 6.1
+        "y.roulin.tk": 6.2
       },
       "last_played": 0,
       "img_icon_url": "eae16718327a78d87ac7ae61db96729926c97a16",
-      "total_hours": 6.1,
+      "total_hours": 6.2,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -2228,7 +2228,7 @@
       "price_usd": 29.99,
       "is_free": false,
       "price_updated": 1796880239.1634707,
-      "cost_per_hour": 4.92,
+      "cost_per_hour": 4.84,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -3226,6 +3226,33 @@
       "achievements_complete": false
     },
     {
+      "appid": "1946550",
+      "name": "Toilet Chronicles",
+      "accounts": {
+        "y.roulin.tk": 2.8
+      },
+      "last_played": 0,
+      "img_icon_url": "e8bf424592514a965ab8f589926154e295d791bf",
+      "total_hours": 2.8,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-12",
+      "price_usd": 7.99,
+      "is_free": false,
+      "price_updated": 1797060048.2195318,
+      "cost_per_hour": 2.85,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "208650",
       "name": "Batman™: Arkham Knight",
       "accounts": {
@@ -3288,6 +3315,33 @@
       "achievements_total": 67,
       "achievements_pct": 6,
       "achievements_complete": true
+    },
+    {
+      "appid": "764790",
+      "name": "The Messenger",
+      "accounts": {
+        "y.roulin.tk": 2.6
+      },
+      "last_played": 0,
+      "img_icon_url": "0557eb871fd0e6c6124532bf959af2604be5aa9d",
+      "total_hours": 2.6,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-04",
+      "price_usd": 19.99,
+      "is_free": false,
+      "price_updated": 1796880273.8472507,
+      "cost_per_hour": 7.69,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
     },
     {
       "appid": "107100",
@@ -3450,33 +3504,6 @@
       "is_free": false,
       "price_updated": 1796880273.0606768,
       "cost_per_hour": 6.52,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "764790",
-      "name": "The Messenger",
-      "accounts": {
-        "y.roulin.tk": 2.3
-      },
-      "last_played": 0,
-      "img_icon_url": "0557eb871fd0e6c6124532bf959af2604be5aa9d",
-      "total_hours": 2.3,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-04",
-      "price_usd": 19.99,
-      "is_free": false,
-      "price_updated": 1796880273.8472507,
-      "cost_per_hour": 8.69,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -3762,33 +3789,6 @@
       "is_free": false,
       "price_updated": 1796880281.0157673,
       "cost_per_hour": 8.33,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "1946550",
-      "name": "Toilet Chronicles",
-      "accounts": {
-        "y.roulin.tk": 1.7
-      },
-      "last_played": 0,
-      "img_icon_url": "e8bf424592514a965ab8f589926154e295d791bf",
-      "total_hours": 1.7,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-12-12",
-      "price_usd": 7.99,
-      "is_free": false,
-      "price_updated": 1797060048.2195318,
-      "cost_per_hour": 4.7,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -4555,6 +4555,60 @@
       "achievements_complete": false
     },
     {
+      "appid": "1293170",
+      "name": "BZZZT",
+      "accounts": {
+        "y.roulin.tk": 0.8
+      },
+      "last_played": 0,
+      "img_icon_url": "12b195aceaa5d5c340877f0283e2273402586387",
+      "total_hours": 0.8,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-04",
+      "price_usd": 11.99,
+      "is_free": false,
+      "price_updated": 1796880305.7163286,
+      "cost_per_hour": 14.99,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
+      "appid": "5165210",
+      "name": "Find The Needle Demo",
+      "accounts": {
+        "y.roulin.tk": 0.8
+      },
+      "last_played": 0,
+      "img_icon_url": "7777deabb30818fd9c527d408c44bd038e70ad73",
+      "total_hours": 0.8,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-15",
+      "price_usd": 0,
+      "is_free": true,
+      "price_updated": 1797335228.224737,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "5053820",
       "name": "Mimic Party",
       "accounts": {
@@ -4699,33 +4753,6 @@
       "is_free": false,
       "price_updated": 1796880304.9419277,
       "cost_per_hour": 4.84,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "1293170",
-      "name": "BZZZT",
-      "accounts": {
-        "y.roulin.tk": 0.7
-      },
-      "last_played": 0,
-      "img_icon_url": "12b195aceaa5d5c340877f0283e2273402586387",
-      "total_hours": 0.7,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-04",
-      "price_usd": 11.99,
-      "is_free": false,
-      "price_updated": 1796880305.7163286,
-      "cost_per_hour": 17.13,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -26066,10 +26093,10 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-12-14T05:23:28+00:00",
+  "family_sync_checked": "2026-12-15T11:46:45+00:00",
   "metadata_warnings": {
     "prices": 0,
-    "achievements": 390
+    "achievements": 391
   },
   "schema_version": 2
 }
