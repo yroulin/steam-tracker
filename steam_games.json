@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T11:46:45.444808+00:00",
+  "generated": "2026-12-16T07:15:01.190119+00:00",
   "source": "api",
   "accounts": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "total_unique_games": 805,
-  "total_hours": 5245.0,
+  "total_hours": 5250.7,
   "games": [
     {
       "appid": "570",
@@ -205,11 +205,11 @@
       "appid": "264710",
       "name": "Subnautica",
       "accounts": {
-        "y.roulin.tk": 108.0
+        "y.roulin.tk": 109.8
       },
       "last_played": 0,
       "img_icon_url": "8a14ceef6e230330a916d7a6324b8c52d464d569",
-      "total_hours": 108.0,
+      "total_hours": 109.8,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -221,7 +221,7 @@
       "price_usd": 29.99,
       "is_free": false,
       "price_updated": 1796880180.3002393,
-      "cost_per_hour": 0.28,
+      "cost_per_hour": 0.27,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -291,11 +291,11 @@
       "appid": "1030300",
       "name": "Hollow Knight: Silksong",
       "accounts": {
-        "y.roulin.tk": 65.4
+        "y.roulin.tk": 67.4
       },
       "last_played": 0,
       "img_icon_url": "b4a999c1302e3ac123c041fd41bb8a34528c6ab5",
-      "total_hours": 65.4,
+      "total_hours": 67.4,
       "owned_count": 1,
       "owned_accounts": [
         "y.roulin.tk"
@@ -307,7 +307,7 @@
       "price_usd": 14.99,
       "is_free": false,
       "price_updated": 1796880183.0487711,
-      "cost_per_hour": 0.23,
+      "cost_per_hour": 0.22,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -417,12 +417,12 @@
       "appid": "4704690",
       "name": "MECCHA CHAMELEON",
       "accounts": {
-        "y.roulin.tk": 14.4,
+        "y.roulin.tk": 14.8,
         "alain.roulin - mx": 31.5
       },
       "last_played": 0,
       "img_icon_url": "fbef288370f6ae51cb0a5066d7fb13d26147c94a",
-      "total_hours": 45.9,
+      "total_hours": 46.3,
       "owned_count": 2,
       "owned_accounts": [
         "alain.roulin - mx",
@@ -2743,6 +2743,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "1946550",
+      "name": "Toilet Chronicles",
+      "accounts": {
+        "y.roulin.tk": 3.7
+      },
+      "last_played": 0,
+      "img_icon_url": "e8bf424592514a965ab8f589926154e295d791bf",
+      "total_hours": 3.7,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-12",
+      "price_usd": 7.99,
+      "is_free": false,
+      "price_updated": 1797060048.2195318,
+      "cost_per_hour": 2.16,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "4108000",
       "name": "Machine Party",
       "accounts": {
@@ -3219,33 +3246,6 @@
       "is_free": false,
       "price_updated": 1796880266.4303012,
       "cost_per_hour": 1.03,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "1946550",
-      "name": "Toilet Chronicles",
-      "accounts": {
-        "y.roulin.tk": 2.8
-      },
-      "last_played": 0,
-      "img_icon_url": "e8bf424592514a965ab8f589926154e295d791bf",
-      "total_hours": 2.8,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-12-12",
-      "price_usd": 7.99,
-      "is_free": false,
-      "price_updated": 1797060048.2195318,
-      "cost_per_hour": 2.85,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -4324,6 +4324,33 @@
       "achievements_complete": false
     },
     {
+      "appid": "5165210",
+      "name": "Find The Needle Demo",
+      "accounts": {
+        "y.roulin.tk": 1.1
+      },
+      "last_played": 0,
+      "img_icon_url": "7777deabb30818fd9c527d408c44bd038e70ad73",
+      "total_hours": 1.1,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-15",
+      "price_usd": 0,
+      "is_free": true,
+      "price_updated": 1797335228.224737,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "43110",
       "name": "Metro 2033",
       "accounts": {
@@ -4575,33 +4602,6 @@
       "is_free": false,
       "price_updated": 1796880305.7163286,
       "cost_per_hour": 14.99,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "5165210",
-      "name": "Find The Needle Demo",
-      "accounts": {
-        "y.roulin.tk": 0.8
-      },
-      "last_played": 0,
-      "img_icon_url": "7777deabb30818fd9c527d408c44bd038e70ad73",
-      "total_hours": 0.8,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-12-15",
-      "price_usd": 0,
-      "is_free": true,
-      "price_updated": 1797335228.224737,
-      "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -5358,6 +5358,33 @@
       "achievements_total": 49,
       "achievements_pct": 0,
       "achievements_complete": true
+    },
+    {
+      "appid": "4081520",
+      "name": "Queen's Domain Demo",
+      "accounts": {
+        "y.roulin.tk": 0.4
+      },
+      "last_played": 0,
+      "img_icon_url": "2fbe1a9f33fd1b3c430c7363829b33c6ef06ee5e",
+      "total_hours": 0.4,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-11-22",
+      "price_usd": 0,
+      "is_free": true,
+      "price_updated": 1797225843.29066,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
     },
     {
       "appid": "218680",
@@ -6312,33 +6339,6 @@
       "is_free": false,
       "price_updated": 1796880350.8094587,
       "cost_per_hour": 62.9,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "4081520",
-      "name": "Queen's Domain Demo",
-      "accounts": {
-        "y.roulin.tk": 0.1
-      },
-      "last_played": 0,
-      "img_icon_url": "2fbe1a9f33fd1b3c430c7363829b33c6ef06ee5e",
-      "total_hours": 0.1,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-11-22",
-      "price_usd": 0,
-      "is_free": true,
-      "price_updated": 1797225843.29066,
-      "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -26093,7 +26093,7 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-12-15T11:46:45+00:00",
+  "family_sync_checked": "2026-12-16T07:15:01+00:00",
   "metadata_warnings": {
     "prices": 0,
     "achievements": 391
