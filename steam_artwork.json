@@ -7,6 +7,13 @@
       "end": "2026-10-08T10:00:00-07:00",
       "desktop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/586fc7dd791c9d03aef33ecf/f33f04a3a01a58a35b2659dab2b6b7fc739c0dca/page_bg_english.webp",
       "mobile": "https://shared.akamai.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/586fc7dd791c9d03aef33ecf/add425e50c48fdc44c99ab49e09ee0036b21fdff/page_bg_mobile_english.webp"
+    },
+    {
+      "name": "Steam Winter Sale 2026",
+      "start": "2026-12-17T10:00:00-08:00",
+      "end": "2027-01-04T10:00:00-08:00",
+      "desktop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/f2ea79d720e1b9d11b888e8a14ba11cc8c367236/page_bg_english.webp",
+      "mobile": "https://shared.akamai.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/ecc223d0910f80c9dfc6585b6eab272167adba71/page_bg_mobile_english.webp"
     }
   ]
 }
