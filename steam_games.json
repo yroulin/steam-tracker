@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T17:52:17.390949+00:00",
+  "generated": "2026-12-18T19:23:18.793573+00:00",
   "source": "api",
   "accounts": [
     {
@@ -1014,7 +1014,7 @@
     },
     {
       "appid": "409710",
-      "name": "BioShock: Legacy Edition",
+      "name": "BioShock Remastered",
       "accounts": {
         "aln024 - cr": 18.9
       },
@@ -5827,7 +5827,7 @@
     },
     {
       "appid": "409720",
-      "name": "BioShock 2: Legacy Edition",
+      "name": "BioShock 2 Remastered",
       "accounts": {
         "aln024 - cr": 0.2
       },
@@ -7990,7 +7990,7 @@
     },
     {
       "appid": "7670",
-      "name": "BioShock",
+      "name": "BioShock (2007)",
       "accounts": {
         "aln024 - cr": 0.0
       },
@@ -25187,7 +25187,7 @@
       "first_seen": "2026-10-04",
       "price_usd": 4.99,
       "is_free": false,
-      "price_updated": 1796974042.333254,
+      "price_updated": 1797621980.422538,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -25219,9 +25219,9 @@
       "family_hours": 0.0,
       "hours_source": "family",
       "first_seen": "2026-10-04",
-      "price_usd": 49.99,
+      "price_usd": 16.49,
       "is_free": false,
-      "price_updated": 1796974042.9975922,
+      "price_updated": 1797621980.8414676,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -25334,9 +25334,9 @@
       "family_hours": 0.0,
       "hours_source": "family",
       "first_seen": "2026-10-04",
-      "price_usd": 14.99,
+      "price_usd": 3.74,
       "is_free": false,
-      "price_updated": 1796974043.535865,
+      "price_updated": 1797621981.3228915,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -26228,9 +26228,9 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-12-18T17:52:17+00:00",
+  "family_sync_checked": "2026-12-18T19:23:19+00:00",
   "metadata_warnings": {
-    "prices": 3,
+    "prices": 0,
     "achievements": 396
   },
   "schema_version": 2
