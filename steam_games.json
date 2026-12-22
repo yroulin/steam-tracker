@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T22:18:59.231940+00:00",
+  "generated": "2026-12-22T20:38:09.042452+00:00",
   "source": "api",
   "accounts": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "total_unique_games": 810,
-  "total_hours": 5267.3,
+  "total_hours": 5273.3,
   "games": [
     {
       "appid": "570",
@@ -418,11 +418,11 @@
       "name": "MECCHA CHAMELEON",
       "accounts": {
         "y.roulin.tk": 14.8,
-        "alain.roulin - mx": 31.5
+        "alain.roulin - mx": 31.6
       },
       "last_played": 0,
       "img_icon_url": "fbef288370f6ae51cb0a5066d7fb13d26147c94a",
-      "total_hours": 46.3,
+      "total_hours": 46.4,
       "owned_count": 2,
       "owned_accounts": [
         "alain.roulin - mx",
@@ -1147,6 +1147,40 @@
       "achievements_complete": true
     },
     {
+      "appid": "1799840",
+      "name": "Queen's Domain",
+      "accounts": {
+        "aln024 - cr": 2.0,
+        "y.roulin.tk": 15.3
+      },
+      "last_played": 1797970357,
+      "img_icon_url": "c08b2cf60419196d6b869022197c4542d87f9fe1",
+      "total_hours": 17.3,
+      "owned_count": 2,
+      "owned_accounts": [
+        "aln024 - cr",
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": "2026-12-22",
+      "first_seen": "2026-12-18",
+      "price_usd": 15.99,
+      "is_free": false,
+      "price_updated": 1797616360.8830247,
+      "cost_per_hour": 0.92,
+      "achieved_by": {
+        "aln024 - cr": {
+          "got": 3,
+          "total": 53
+        }
+      },
+      "achievements_got": 3,
+      "achievements_total": 53,
+      "achievements_pct": 6,
+      "achievements_complete": false
+    },
+    {
       "appid": "993090",
       "name": "Lossless Scaling",
       "accounts": {
@@ -1629,33 +1663,6 @@
       "achievements_complete": false
     },
     {
-      "appid": "1799840",
-      "name": "Queen's Domain",
-      "accounts": {
-        "y.roulin.tk": 11.8
-      },
-      "last_played": 0,
-      "img_icon_url": "c08b2cf60419196d6b869022197c4542d87f9fe1",
-      "total_hours": 11.8,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-12-18",
-      "price_usd": 15.99,
-      "is_free": false,
-      "price_updated": 1797616360.8830247,
-      "cost_per_hour": 1.36,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
       "appid": "3242750",
       "name": "Level Devil",
       "accounts": {
@@ -2084,6 +2091,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "848450",
+      "name": "Subnautica: Below Zero",
+      "accounts": {
+        "y.roulin.tk": 6.6
+      },
+      "last_played": 0,
+      "img_icon_url": "eae16718327a78d87ac7ae61db96729926c97a16",
+      "total_hours": 6.6,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-10-04",
+      "price_usd": 7.49,
+      "is_free": false,
+      "price_updated": 1797535783.2539136,
+      "cost_per_hour": 1.13,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "265300",
       "name": "Lords Of The Fallen",
       "accounts": {
@@ -2234,33 +2268,6 @@
       "achievements_total": 0,
       "achievements_pct": null,
       "achievements_complete": true
-    },
-    {
-      "appid": "848450",
-      "name": "Subnautica: Below Zero",
-      "accounts": {
-        "y.roulin.tk": 6.2
-      },
-      "last_played": 0,
-      "img_icon_url": "eae16718327a78d87ac7ae61db96729926c97a16",
-      "total_hours": 6.2,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-10-04",
-      "price_usd": 7.49,
-      "is_free": false,
-      "price_updated": 1797535783.2539136,
-      "cost_per_hour": 1.21,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
     },
     {
       "appid": "372000",
@@ -4396,7 +4403,7 @@
       "first_seen": "2026-12-15",
       "price_usd": 0,
       "is_free": true,
-      "price_updated": 1797335228.224737,
+      "price_updated": 1797971916.9223502,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -26228,7 +26235,7 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-12-21T22:18:59+00:00",
+  "family_sync_checked": "2026-12-22T20:38:09+00:00",
   "metadata_warnings": {
     "prices": 0,
     "achievements": 396
