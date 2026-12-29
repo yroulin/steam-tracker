@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:00:36.536199+00:00",
+  "generated": "2026-12-29T21:40:07.094479+00:00",
   "source": "api",
   "accounts": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "total_unique_games": 811,
-  "total_hours": 5307.5,
+  "total_hours": 5313.0,
   "games": [
     {
       "appid": "570",
@@ -315,6 +315,40 @@
       "achievements_complete": false
     },
     {
+      "appid": "1799840",
+      "name": "Queen's Domain",
+      "accounts": {
+        "aln024 - cr": 24.9,
+        "y.roulin.tk": 29.8
+      },
+      "last_played": 1798565380,
+      "img_icon_url": "c08b2cf60419196d6b869022197c4542d87f9fe1",
+      "total_hours": 54.7,
+      "owned_count": 2,
+      "owned_accounts": [
+        "aln024 - cr",
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": "2026-12-29",
+      "first_seen": "2026-12-18",
+      "price_usd": 15.99,
+      "is_free": false,
+      "price_updated": 1798230044.7888703,
+      "cost_per_hour": 0.29,
+      "achieved_by": {
+        "aln024 - cr": {
+          "got": 15,
+          "total": 53
+        }
+      },
+      "achievements_got": 15,
+      "achievements_total": 53,
+      "achievements_pct": 28,
+      "achievements_complete": false
+    },
+    {
       "appid": "2350790",
       "name": "Moonlighter 2: The Endless Vault",
       "accounts": {
@@ -339,40 +373,6 @@
       "achievements_got": 0,
       "achievements_total": 0,
       "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "1799840",
-      "name": "Queen's Domain",
-      "accounts": {
-        "aln024 - cr": 22.4,
-        "y.roulin.tk": 29.0
-      },
-      "last_played": 1798501173,
-      "img_icon_url": "c08b2cf60419196d6b869022197c4542d87f9fe1",
-      "total_hours": 51.4,
-      "owned_count": 2,
-      "owned_accounts": [
-        "aln024 - cr",
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": "2026-12-28",
-      "first_seen": "2026-12-18",
-      "price_usd": 15.99,
-      "is_free": false,
-      "price_updated": 1798230044.7888703,
-      "cost_per_hour": 0.31,
-      "achieved_by": {
-        "aln024 - cr": {
-          "got": 3,
-          "total": 53
-        }
-      },
-      "achievements_got": 3,
-      "achievements_total": 53,
-      "achievements_pct": 6,
       "achievements_complete": false
     },
     {
@@ -3287,6 +3287,33 @@
       "achievements_complete": false
     },
     {
+      "appid": "3797790",
+      "name": "Abyssal Lapidary",
+      "accounts": {
+        "y.roulin.tk": 2.6
+      },
+      "last_played": 0,
+      "img_icon_url": "627d62e831984c45802bbbc7fc7bc090b103f78d",
+      "total_hours": 2.6,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-18",
+      "price_usd": 17.99,
+      "is_free": false,
+      "price_updated": 1798230066.991001,
+      "cost_per_hour": 6.92,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "208650",
       "name": "Batman™: Arkham Knight",
       "accounts": {
@@ -4403,7 +4430,7 @@
       "first_seen": "2026-12-15",
       "price_usd": 0,
       "is_free": true,
-      "price_updated": 1797971916.9223502,
+      "price_updated": 1798580438.2728744,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -4792,33 +4819,6 @@
       "achievements_total": 46,
       "achievements_pct": 0,
       "achievements_complete": true
-    },
-    {
-      "appid": "3797790",
-      "name": "Abyssal Lapidary",
-      "accounts": {
-        "y.roulin.tk": 0.7
-      },
-      "last_played": 0,
-      "img_icon_url": "627d62e831984c45802bbbc7fc7bc090b103f78d",
-      "total_hours": 0.7,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-12-18",
-      "price_usd": 17.99,
-      "is_free": false,
-      "price_updated": 1798230066.991001,
-      "cost_per_hour": 25.7,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
     },
     {
       "appid": "1337010",
@@ -5339,6 +5339,33 @@
       "is_free": false,
       "price_updated": 1798143961.3837202,
       "cost_per_hour": 9.35,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
+      "appid": "4045480",
+      "name": "Drawquarium",
+      "accounts": {
+        "y.roulin.tk": 0.4
+      },
+      "last_played": 0,
+      "img_icon_url": "68b9425628d09dc3ab883ed03eb47ef37d6142a1",
+      "total_hours": 0.4,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-18",
+      "price_usd": 8.99,
+      "is_free": false,
+      "price_updated": 1798230077.3703573,
+      "cost_per_hour": 22.47,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -6248,33 +6275,6 @@
       "is_free": false,
       "price_updated": 1798143979.9793694,
       "cost_per_hour": 17.9,
-      "achieved_by": {},
-      "achievements_got": 0,
-      "achievements_total": 0,
-      "achievements_pct": null,
-      "achievements_complete": false
-    },
-    {
-      "appid": "4045480",
-      "name": "Drawquarium",
-      "accounts": {
-        "y.roulin.tk": 0.1
-      },
-      "last_played": 0,
-      "img_icon_url": "68b9425628d09dc3ab883ed03eb47ef37d6142a1",
-      "total_hours": 0.1,
-      "owned_count": 1,
-      "owned_accounts": [
-        "y.roulin.tk"
-      ],
-      "family": false,
-      "hours_source": "accounts",
-      "last_played_iso": null,
-      "first_seen": "2026-12-18",
-      "price_usd": 8.99,
-      "is_free": false,
-      "price_updated": 1798230077.3703573,
-      "cost_per_hour": 89.9,
       "achieved_by": {},
       "achievements_got": 0,
       "achievements_total": 0,
@@ -26267,7 +26267,7 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-12-29T00:00:36+00:00",
+  "family_sync_checked": "2026-12-29T21:40:07+00:00",
   "metadata_warnings": {
     "prices": 0,
     "achievements": 396
