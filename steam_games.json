@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:40:07.094479+00:00",
+  "generated": "2026-12-30T23:38:32.242558+00:00",
   "source": "api",
   "accounts": [
     {
@@ -31,8 +31,8 @@
       "avatar": "https://avatars.steamstatic.com/8df1d8e32138fea510acb734f89c5fd0fa4dc411_full.jpg"
     }
   ],
-  "total_unique_games": 811,
-  "total_hours": 5313.0,
+  "total_unique_games": 819,
+  "total_hours": 5316.5,
   "games": [
     {
       "appid": "570",
@@ -318,12 +318,12 @@
       "appid": "1799840",
       "name": "Queen's Domain",
       "accounts": {
-        "aln024 - cr": 24.9,
-        "y.roulin.tk": 29.8
+        "aln024 - cr": 28.2,
+        "y.roulin.tk": 29.9
       },
-      "last_played": 1798565380,
+      "last_played": 1798656476,
       "img_icon_url": "c08b2cf60419196d6b869022197c4542d87f9fe1",
-      "total_hours": 54.7,
+      "total_hours": 58.1,
       "owned_count": 2,
       "owned_accounts": [
         "aln024 - cr",
@@ -331,12 +331,12 @@
       ],
       "family": false,
       "hours_source": "accounts",
-      "last_played_iso": "2026-12-29",
+      "last_played_iso": "2026-12-30",
       "first_seen": "2026-12-18",
       "price_usd": 15.99,
       "is_free": false,
       "price_updated": 1798230044.7888703,
-      "cost_per_hour": 0.29,
+      "cost_per_hour": 0.28,
       "achieved_by": {
         "aln024 - cr": {
           "got": 15,
@@ -6520,6 +6520,33 @@
       "achievements_complete": false
     },
     {
+      "appid": "1533420",
+      "name": "Neon White",
+      "accounts": {
+        "y.roulin.tk": 0.1
+      },
+      "last_played": 0,
+      "img_icon_url": "0c26e58be78678cb80716370bd607778d85b3ab5",
+      "total_hours": 0.1,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 9.99,
+      "is_free": false,
+      "price_updated": 1798673968.6457763,
+      "cost_per_hour": 99.9,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "2071280",
       "name": "Ravenswatch",
       "accounts": {
@@ -6729,6 +6756,33 @@
       "price_usd": 8.99,
       "is_free": false,
       "price_updated": 1798143988.7892625,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
+      "appid": "1381440",
+      "name": "80's OVERDRIVE",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "027b72da1355681f80731165b20eca833f61c9fa",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 0.99,
+      "is_free": false,
+      "price_updated": 1798673971.2335534,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -7892,6 +7946,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "1864950",
+      "name": "Beastieball",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "b53d5ad018812611a3443cef9fef251b2b6efbb6",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 19.99,
+      "is_free": false,
+      "price_updated": 1798673976.7286298,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "49600",
       "name": "Beat Hazard",
       "accounts": {},
@@ -8462,6 +8543,33 @@
       "achievements_total": 0,
       "achievements_pct": null,
       "achievements_complete": true
+    },
+    {
+      "appid": "2747550",
+      "name": "Bloodshed",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "019d3981976fd57a7e034f325018b8d42c754ef4",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 1.55,
+      "is_free": false,
+      "price_updated": 1798673979.894183,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
     },
     {
       "appid": "692850",
@@ -14613,6 +14721,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "1573090",
+      "name": "Impaler Gold",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "352f7f572d484f2aa82fdde5bb1c8be57155419d",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 1.74,
+      "is_free": false,
+      "price_updated": 1798674018.7973323,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "304430",
       "name": "INSIDE",
       "accounts": {
@@ -17192,6 +17327,33 @@
       "achievements_complete": true
     },
     {
+      "appid": "2416450",
+      "name": "MOUSE: P.I. For Hire",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "6801b6dca9608f4ce32d718b127cb45ed874d316",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 19.79,
+      "is_free": false,
+      "price_updated": 1798674037.5994394,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
       "appid": "996770",
       "name": "Moving Out",
       "accounts": {
@@ -18896,6 +19058,33 @@
       "achievements_total": 0,
       "achievements_pct": null,
       "achievements_complete": true
+    },
+    {
+      "appid": "893680",
+      "name": "Project Warlock",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "6e1557224dd588a37d87f968ddadc6f860b61441",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 1.2,
+      "is_free": false,
+      "price_updated": 1798674046.9625542,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
     },
     {
       "appid": "108600",
@@ -25736,7 +25925,7 @@
         "y.roulin.tk": 0.0
       },
       "last_played": 0,
-      "img_icon_url": "8ec65580cb2e3d9564d1afa757c9cfc643250411",
+      "img_icon_url": "310174afbd865d9b265bfcddc2e60e35dd43bbb9",
       "total_hours": 0.0,
       "owned_count": 1,
       "owned_accounts": [
@@ -25776,6 +25965,33 @@
       "price_usd": 4.79,
       "is_free": false,
       "price_updated": 1798230185.3636968,
+      "cost_per_hour": null,
+      "achieved_by": {},
+      "achievements_got": 0,
+      "achievements_total": 0,
+      "achievements_pct": null,
+      "achievements_complete": false
+    },
+    {
+      "appid": "1715590",
+      "name": "Wizordum",
+      "accounts": {
+        "y.roulin.tk": 0.0
+      },
+      "last_played": 0,
+      "img_icon_url": "a51879ea935f542955fb2a2242a13d22f50e10f4",
+      "total_hours": 0.0,
+      "owned_count": 1,
+      "owned_accounts": [
+        "y.roulin.tk"
+      ],
+      "family": false,
+      "hours_source": "accounts",
+      "last_played_iso": null,
+      "first_seen": "2026-12-30",
+      "price_usd": 7.99,
+      "is_free": false,
+      "price_updated": 1798674089.816493,
       "cost_per_hour": null,
       "achieved_by": {},
       "achievements_got": 0,
@@ -26267,10 +26483,10 @@
   ],
   "family_sync_status": "stale",
   "family_last_success": "2026-10-05T00:28:45.228923+00:00",
-  "family_sync_checked": "2026-12-29T21:40:07+00:00",
+  "family_sync_checked": "2026-12-30T23:38:32+00:00",
   "metadata_warnings": {
     "prices": 0,
-    "achievements": 396
+    "achievements": 404
   },
   "schema_version": 2
 }
